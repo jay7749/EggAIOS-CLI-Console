@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>蛋蛋 AI 統一控制中心</title>
+  <link rel="stylesheet" href="/web/style.css">
+  <script src="/web/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至主要內容</a>
+  <header class="top">
+    <div class="brand"><button type="button" id="menu" aria-label="展開導覽" aria-expanded="false">☰</button><span class="egg" aria-hidden="true"></span><b>EGG AI OS</b></div>
+    <div class="top-side"><span class="online" id="connection" role="status">正在連線</span><button id="theme" type="button" aria-label="切換顯示模式">切換主題</button></div>
+  </header>
+  <div class="layout"><aside id="nav-rail"><nav id="nav" aria-label="主導覽"></nav><div class="rail-foot"><span class="mark-dot"></span>本機控制中心 <span id="version"></span></div></aside>
+   <main id="main" tabindex="-1"><div class="subhead" id="breadcrumb"></div><h1 id="title"></h1><p id="notice" role="status" hidden></p><div id="page"></div></main>
+  </div>
+  <dialog id="detail"><div class="dialog-head"><h2 id="dialog-title">任務詳情</h2><button id="close-detail" type="button">關閉</button></div><div id="dialog-content"></div></dialog>
+</body>
+</html>

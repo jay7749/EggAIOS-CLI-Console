@@ -1,0 +1,51 @@
+skills find
+
+Install with npx skills add <owner/repo@skill>
+
+obra/superpowers@verification-before-completion 288K installs
+└ https://skills.sh/obra/superpowers/verification-before-completion
+
+obra/clank@Verification Before Completion 27 installs
+└ https://skills.sh/obra/clank/verification-before-completion
+
+obra/superpowers@requesting-code-review 291K installs
+skills use
+You are being given a Skill to execute for the user's next request.
+
+Use the following SKILL.md as your instructions:
+
+<SKILL.md>
+---
+name: egg-auto-testing
+description: 當要求執行驗收、回歸測試或確認實際通過狀態時，保留可重跑的結果。
+metadata:
+  triggers: "驗收|回歸測試|自動測試|acceptance test|regression test"
+skills add
+[
+  {
+    "name": "egg-auto-testing",
+    "status": "installed",
+    "source": "<workspace>\\skills\\egg-auto-testing",
+    "ref": null,
+    "hash": "11817cdb6cf8e574d8f2c703b5819e15b72c5a25c87aaf6a6d320568e795c0ae",
+    "path": "<workspace>\\.local\\tool-test\\vercel-client\\.agents\\skills\\egg-auto-testing",
+    "scope": "project",
+    "agents": [
+skills list
+Project Skills
+
+egg-auto-testing .\.agents\skills\egg-auto-testing
+  Agents: Antigravity CLI, Codex, Gemini CLI, OpenCode  Source: <skill-worktree>\skills\egg-auto-testing
+
+skills check
+Checking for skill updates…
+
+No project skills to update.
+Install project skills with npx skills add <package>
+
+
+skills update
+Checking for skill updates…
+
+No project skills to update.
+Install project skills with npx skills add <package>

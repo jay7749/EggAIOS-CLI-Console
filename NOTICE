@@ -1,0 +1,15 @@
+EggAIOS CLI Console
+Copyright 2026 jay7749 and EggAIOS contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product does NOT bundle any third-party source code. Python dependencies are
+installed on the user's machine from PyPI with pinned hashes (requirements.lock);
+their licenses are summarized in THIRD_PARTY_LICENSES.md and reproduced in THIRD_PARTY_NOTICES.
+
+Vendor CLIs (OpenAI Codex CLI, Anthropic Claude Code, Google Antigravity CLI, xAI Grok CLI) are
+NOT distributed with this project. INSTALL.cmd can download agy.exe and grok.exe directly from the vendors' official URLs (SHA-256 + Authenticode
+checked) and installs the pinned npm package @google/gemini-cli 0.71.1 into .local; all remain under the vendors' own terms.
+
+"OpenAI", "Codex", "Anthropic", "Claude", "Google", "Antigravity", "xAI" and "Grok" are trademarks of their
+respective owners. This project is independent and is not affiliated with or endorsed by them.

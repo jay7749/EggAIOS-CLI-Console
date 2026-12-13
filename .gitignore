@@ -1,0 +1,11 @@
+.local/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+playwright-report/
+
+.env
+*.log
+*.sqlite3
+*.db

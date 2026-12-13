@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "egg-ab-computer",
+      "description": "當規劃 A／B 電腦分工、常駐服務或 B 電腦移轉時，確認主機邊界。",
+      "path": "skills/egg-ab-computer",
+      "source": "project:///skills/egg-ab-computer",
+      "url": "project:///skills/egg-ab-computer",
+      "commit": "f25a5f0b1b8d693865db631beb8b15bd72109837",
+      "sha256": "1b41dd05d09aa2b22fe299a0420ed0ce5b52fdcf972bc05ccd7c8e1de7df9584",
+      "license": "Apache-2.0",
+      "installed_at": "2026-11-24T11:44:54+00:00",
+      "test": "PASS",
+      "triggers": [
+        "b 電腦",
+        "b電腦",
+        "a／b",
+        "常駐服務",
+        "ab computer"
+      ]
+    },
+    {
+      "name": "egg-ai-handoff",
+      "description": "當 AI 接手、交接或恢復跨模型任務時，重建可驗證的工作現場。",
+      "path": "skills/egg-ai-handoff",
+      "source": "project:///skills/egg-ai-handoff",
+      "url": "project:///skills/egg-ai-handoff",
+      "commit": "f25a5f0b1b8d693865db631beb8b15bd72109837",
+      "sha256": "6284e2bc7c51ab80e7d85d4e85f139d32a450468bf5d8efeaf8ca671e408af34",
+      "license": "Apache-2.0",
+      "installed_at": "2026-11-24T11:44:54+00:00",
+      "test": "PASS",
+      "triggers": [
+        "交接",
+        "接手",
+        "handoff"
+      ]
+    },
+    {
+      "name": "egg-ai-router",
+      "description": "當任務要求選擇 AI、切換供應商或指定模型時，依可用會員授權路由。",
+      "path": "skills/egg-ai-router",
+      "source": "project:///skills/egg-ai-router",
+      "url": "project:///skills/egg-ai-router",
+      "commit": "f25a5f0b1b8d693865db631beb8b15bd72109837",
+      "sha256": "ee821fb8934d5401df801dc5e20e61be467ff983af5d5bdb7e7825e5b8e43540",
+      "license": "Apache-2.0",
+      "installed_at": "2026-11-24T11:44:54+00:00",
+      "test": "PASS",
+      "triggers": [
+        "選擇 AI",
+        "選擇模型",
+        "指定模型",
+        "自動路由",
+        "router",
+        "換模型"
+      ]
+    },
+    {
+      "name": "egg-auto-testing",
+      "description": "當要求執行驗收、回歸測試或確認實際通過狀態時，保留可重跑的結果。",
+      "path": "skills/egg-auto-testing",
+      "source": "project:///skills/egg-auto-testing",
+      "url": "project:///skills/egg-auto-testing",
+      "commit": "f25a5f0b1b8d693865db631beb8b15bd72109837",
+      "sha256": "87e35266753fba079935812884abe7ba13ecb64c43cbcdf86623e0fc20053a95",
+      "license": "Apache-2.0",
+      "installed_at": "2026-11-24T11:44:54+00:00",
+      "test": "PASS",
+      "triggers": [
+        "驗收",
+        "回歸測試",
+        "自動測試",
+        "acceptance test",
+        "regression test"
+      ]
+    },
+    {
+      "name": "egg-git-worktree",
+      "description": "當建立平行分支、整合修改或處理 Git worktree 時，隔離工作範圍。",
+      "path": "skills/egg-git-worktree",
+      "source": "project:///skills/egg-git-worktree",
+      "url": "project:///skills/egg-git-worktree",
+      "commit": "f25a5f0b1b8d693865db631beb8b15bd72109837",
+      "sha256": "476c92ebc5486a2604d57e0686853f6d44e8aab964e7ac1b77415698017b410b",
+      "license": "Apache-2.0",
+      "installed_at": "2026-11-24T11:44:54+00:00",
+      "test": "PASS",
+      "triggers": [
+        "worktree",
+        "工作樹",
+        "合併衝突"
+      ]
+    },
+    {
+      "name": "egg-github-research",
+      "description": "當要求比較 GitHub 儲存庫、MCP 或 CLI Adapter 時，查核實作與維護證據。",
+      "path": "skills/egg-github-research",
+      "source": "project:///skills/egg-github-research",
+      "url": "project:///skills/egg-github-research",
+      "commit": "f25a5f0b1b8d693865db631beb8b15bd72109837",
+      "sha256": "9b689cddea995b5e3ac8e34a30ca23e354f818da4e02ea139ccb3e30fc52c612",
+      "license": "Apache-2.0",
+      "installed_at": "2026-11-24T11:44:54+00:00",
+      "test": "PASS",
+      "triggers": [
+        "github",
+        "開源研究",
+        "開源搜尋",
+        "mcp server"
+      ]
+    },
+    {
+      "name": "egg-multi-agent",
+      "description": "當要求平行回答、獨立審查、多 AI 辯論或融合時，協調隔離任務與結果。",
+      "path": "skills/egg-multi-agent",
+      "source": "project:///skills/egg-multi-agent",
+      "url": "project:///skills/egg-multi-agent",
+      "commit": "f25a5f0b1b8d693865db631beb8b15bd72109837",
+      "sha256": "e38cb1064d8bbd37aca59f7e42b6badd65de3fd18445ca7a9af7e0ef970735f4",
+      "license": "Apache-2.0",
+      "installed_at": "2026-11-24T11:44:54+00:00",
+      "test": "PASS",
+      "triggers": [
+        "平行回答",
+        "多模型",
+        "獨立審查",
+        "辯論",
+        "多 ai",
+        "multi-agent",
+        "parallel agents"
+      ]
+    },
+    {
+      "name": "egg-project-manager",
+      "description": "當拆解需求、安排相依任務或更新里程碑時，維護可驗收的開發進度。",
+      "path": "skills/egg-project-manager",
+      "source": "project:///skills/egg-project-manager",
+      "url": "project:///skills/egg-project-manager",
+      "commit": "f25a5f0b1b8d693865db631beb8b15bd72109837",
+      "sha256": "64155fb43ba43e7f5a26099f0ee23167c926caeb273e187e3af04183694de2ee",
+      "license": "Apache-2.0",
+      "installed_at": "2026-11-24T11:44:54+00:00",
+      "test": "PASS",
+      "triggers": [
+        "開發進度",
+        "任務依賴",
+        "專案管理",
+        "里程碑",
+        "project manager"
+      ]
+    },
+    {
+      "name": "egg-quota-manager",
+      "description": "當查詢會員額度、遭遇限制或需要暫停工作時，辨識供應商回報。",
+      "path": "skills/egg-quota-manager",
+      "source": "project:///skills/egg-quota-manager",
+      "url": "project:///skills/egg-quota-manager",
+      "commit": "f25a5f0b1b8d693865db631beb8b15bd72109837",
+      "sha256": "b8c46d3f25506057a71dfc32ff7ec272bc49576e59cdfeff8c9087d15783c540",
+      "license": "Apache-2.0",
+      "installed_at": "2026-11-24T11:44:54+00:00",
+      "test": "PASS",
+      "triggers": [
+        "額度",
+        "用量",
+        "quota",
+        "rate limit"
+      ]
+    },
+    {
+      "name": "egg-shared-memory",
+      "description": "當保存、查詢或匯出專案記憶時，維護有來源且可讀的工作紀錄。",
+      "path": "skills/egg-shared-memory",
+      "source": "project:///skills/egg-shared-memory",
+      "url": "project:///skills/egg-shared-memory",
+      "commit": "f25a5f0b1b8d693865db631beb8b15bd72109837",
+      "sha256": "f2dcfb24a5569ff62f42a0e20332444c02f36aef1f600c69f4f37ddf18bd8f77",
+      "license": "Apache-2.0",
+      "installed_at": "2026-11-24T11:44:54+00:00",
+      "test": "PASS",
+      "triggers": [
+        "專案記憶",
+        "共用記憶",
+        "shared memory"
+      ]
+    },
+    {
+      "name": "egg-skill-discovery",
+      "description": "當任務要求尋找或建立適合專案的 Skill 時，找出可追溯的候選。",
+      "path": "skills/egg-skill-discovery",
+      "source": "project:///skills/egg-skill-discovery",
+      "url": "project:///skills/egg-skill-discovery",
+      "commit": "f25a5f0b1b8d693865db631beb8b15bd72109837",
+      "sha256": "77ce15c5c53755713e20c154d7df167a03ec021c9d415e34ae9499ea4f5fe329",
+      "license": "Apache-2.0",
+      "installed_at": "2026-11-24T11:44:54+00:00",
+      "test": "PASS",
+      "triggers": [
+        "找技能",
+        "尋找技能",
+        "技能搜尋",
+        "找 skill",
+        "find skill",
+        "skill discovery"
+      ]
+    },
+    {
+      "name": "egg-skill-security",
+      "description": "當安裝、更新或審查外部 Skill 時，核對來源、內容、權限與授權。",
+      "path": "skills/egg-skill-security",
+      "source": "project:///skills/egg-skill-security",
+      "url": "project:///skills/egg-skill-security",
+      "commit": "f25a5f0b1b8d693865db631beb8b15bd72109837",
+      "sha256": "8012b496ba5350f6ca539f885e24d680e1345b9894d18d9c6659ae6ae4ec26e5",
+      "license": "Apache-2.0",
+      "installed_at": "2026-11-24T11:44:54+00:00",
+      "test": "PASS",
+      "triggers": [
+        "審查技能",
+        "技能安全",
+        "安裝技能",
+        "外部 skill",
+        "skill security"
+      ]
+    },
+    {
+      "name": "egg-systematic-debugging",
+      "description": "當測試失敗、CLI 當機或出現可重現錯誤時，診斷根因並驗證修復。",
+      "path": "skills/egg-systematic-debugging",
+      "source": "project:///skills/egg-systematic-debugging",
+      "url": "project:///skills/egg-systematic-debugging",
+      "commit": "f25a5f0b1b8d693865db631beb8b15bd72109837",
+      "sha256": "fce7ea91d0f8c3042826c3ea47bfb90f70a6cc90f2d6c17f9142bb44f6ac8a87",
+      "license": "Apache-2.0",
+      "installed_at": "2026-11-24T11:44:54+00:00",
+      "test": "PASS",
+      "triggers": [
+        "除錯",
+        "重現錯誤",
+        "測試失敗",
+        "debugging",
+        "當機"
+      ]
+    }
+  ],
+  "reviewed_external": [
+    {
+      "repo": "obra/superpowers",
+      "path": "skills/verification-before-completion",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "files": {
+        "SKILL.md": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+      },
+      "license": "MIT",
+      "license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+      "triggers": [
+        "verification-before-completion",
+        "完成前驗證"
+      ]
+    }
+  ]
+}

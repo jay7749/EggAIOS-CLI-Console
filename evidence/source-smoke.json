@@ -1,0 +1,41 @@
+{
+  "mco": {
+    "check": "local Python runtime decoded two JSONL events",
+    "status": "PASS"
+  },
+  "Augani": {
+    "check": "confirmed fcntl dependency absent on Windows",
+    "status": "PASS"
+  },
+  "CodeAlive": {
+    "check": "parse ACP Grok adapter on Python 3.12",
+    "status": "PASS"
+  },
+  "zetbrush": {
+    "check": "parse Bun MCP dispatcher using Node syntax checker",
+    "status": "PASS"
+  },
+  "orka": {
+    "check": "Git for Windows Bash syntax check only",
+    "status": "PASS"
+  },
+  "OpenAI plugins": {
+    "check": "resolve marketplace local plugin directories",
+    "status": "PASS"
+  },
+  "OrchestratorInc": {
+    "check": "full Go MCP daemon build",
+    "status": "SKIPPED",
+    "reason": "Go build toolchain absent; inspected cmd/ao-mcp and daemon dispatch"
+  },
+  "vercel-labs": {
+    "check": "real find/use/add/list in isolated scope",
+    "status": "PASS",
+    "evidence": "evidence/skills/vercel-cli.txt"
+  },
+  "obra": {
+    "check": "pinned doc-only skill acquired and hash-validated",
+    "status": "PASS",
+    "evidence": "evidence/skills/live-review.json"
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "status": "PASS",
+  "created": "2026-12-13T16:58:17+08:00",
+  "summary": "52 tests, 0 failed, 0 skipped",
+  "checks": [
+    {
+      "name": "test_antigravity_account.AntigravityAccountTests.test_ambiguous_method_does_not_override_enterprise",
+      "status": "PASS"
+    },
+    {
+      "name": "test_antigravity_account.AntigravityAccountTests.test_catalog_does_not_imply_google_subscription",
+      "status": "PASS"
+    },
+    {
+      "name": "test_antigravity_account.AntigravityAccountTests.test_expired_quota_never_uses_other_sessions_observations",
+      "status": "PASS"
+    },
+    {
+      "name": "test_antigravity_account.AntigravityAccountTests.test_quota_preserves_groups_zero_and_unknown_reset",
+      "status": "PASS"
+    },
+    {
+      "name": "test_antigravity_account.AntigravityAccountTests.test_requests_disable_credits_and_treat_slash_text_as_data",
+      "status": "PASS"
+    },
+    {
+      "name": "test_antigravity_account.AntigravityAccountTests.test_tier_callback_preserves_official_name_only",
+      "status": "PASS"
+    },
+    {
+      "name": "test_cli_accounts.AccountTests.test_google_api_config_precedes_catalog_and_oauth_receipt",
+      "status": "PASS"
+    },
+    {
+      "name": "test_cli_accounts.AccountTests.test_login_success_and_cancel_both_refresh_only_target",
+      "status": "PASS"
+    },
+    {
+      "name": "test_cli_accounts.AccountTests.test_management_allowlist_and_duplicate_login",
+      "status": "PASS"
+    },
+    {
+      "name": "test_cli_accounts.AccountTests.test_official_login_receipt_is_bound_to_binary",
+      "status": "PASS"
+    },
+    {
+      "name": "test_cli_accounts.AccountTests.test_offline_catalog_and_network_failure_are_distinct",
+      "status": "PASS"
+    },
+    {
+      "name": "test_cli_accounts.AccountTests.test_quota_only_accepts_explicit_remaining_percent",
+      "status": "PASS"
+    },
+    {
+      "name": "test_cli_accounts.AccountTests.test_user_path_preserves_variable_entries_order_and_duplicates",
+      "status": "PASS"
+    },
+    {
+      "name": "test_cli_accounts.AccountTests.test_version_failure_does_not_claim_installed",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_cancel_running",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_detect_native_worktree_change_before_proposal",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_failing_validation_preserves_diff",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_independent_review",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_one_broken_probe_keeps_other_membership_available",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_origin_host_and_admin_boundary",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_out_of_scope_not_written",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_parallel_debate_independence_and_synthesis",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_parallel_quota_uses_distinct_reserve",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_plain_chat_keeps_workspace_verification_out_of_model_instructions",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_quota_checkpoint_fallback_and_handoff",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_retry_review_reuses_exact_proposal",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_review_diff_dependencies_and_conflict",
+      "status": "PASS"
+    },
+    {
+      "name": "test_engine.EngineTests.test_unavailable_pause_retry",
+      "status": "PASS"
+    },
+    {
+      "name": "test_providers.ProviderTests.test_authenticated_api_account_is_not_membership",
+      "status": "PASS"
+    },
+    {
+      "name": "test_providers.ProviderTests.test_catalog_without_membership_attestation_is_blocked",
+      "status": "PASS"
+    },
+    {
+      "name": "test_providers.ProviderTests.test_cli_parsers",
+      "status": "PASS"
+    },
+    {
+      "name": "test_providers.ProviderTests.test_grok_offline_catalog_is_not_evidence_of_login",
+      "status": "PASS"
+    },
+    {
+      "name": "test_providers.ProviderTests.test_keys_and_endpoint_overrides_are_never_inherited",
+      "status": "PASS"
+    },
+    {
+      "name": "test_providers.ProviderTests.test_malformed_antigravity_result_is_not_an_answer",
+      "status": "PASS"
+    },
+    {
+      "name": "test_providers.ProviderTests.test_manual_login_and_cancellation_do_not_start_cli",
+      "status": "PASS"
+    },
+    {
+      "name": "test_providers.ProviderTests.test_model_answer_not_interpreted_as_provider_fault",
+      "status": "PASS"
+    },
+    {
+      "name": "test_providers.ProviderTests.test_preflight_process_observes_task_timeout",
+      "status": "PASS"
+    },
+    {
+      "name": "test_providers.ProviderTests.test_process_tree_cancel_and_timeout",
+      "status": "PASS"
+    },
+    {
+      "name": "test_providers.ProviderTests.test_quota_block_precedes_inference",
+      "status": "PASS"
+    },
+    {
+      "name": "test_providers.ProviderTests.test_structured_failure",
+      "status": "PASS"
+    },
+    {
+      "name": "test_skills.SkillCenterTests.test_changed_digest_unknown_license_and_scripts_remain_in_quarantine",
+      "status": "PASS"
+    },
+    {
+      "name": "test_skills.SkillCenterTests.test_core_metadata_integrity_and_discriminating_triggers",
+      "status": "PASS"
+    },
+    {
+      "name": "test_skills.SkillCenterTests.test_implicit_discovery_fetches_only_the_reviewed_revision",
+      "status": "PASS"
+    },
+    {
+      "name": "test_skills.SkillCenterTests.test_isolated_validation_rejects_yaml_aliases_and_oversized_input",
+      "status": "PASS"
+    },
+    {
+      "name": "test_skills.SkillCenterTests.test_local_builtin_cannot_be_overwritten",
+      "status": "PASS"
+    },
+    {
+      "name": "test_skills.SkillCenterTests.test_new_version_then_rollback_and_uninstall",
+      "status": "PASS"
+    },
+    {
+      "name": "test_skills.SkillCenterTests.test_pinned_file_installs_and_query_loads_exact_reviewed_bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "test_skills.SkillCenterTests.test_reject_nonpublic_url_and_invalid_source_path_before_network",
+      "status": "PASS"
+    },
+    {
+      "name": "test_skills.SkillCenterTests.test_unknown_task_creates_local_skill_with_stable_identity",
+      "status": "PASS"
+    },
+    {
+      "name": "test_workspace_env.WorkspaceEnvTests.test_clean_env_drops_all_git_variables",
+      "status": "PASS"
+    },
+    {
+      "name": "test_workspace_env.WorkspaceEnvTests.test_polluted_git_dir_does_not_break_workspace",
+      "status": "PASS"
+    },
+    {
+      "name": "test_workspace_env.WorkspaceEnvTests.test_status_or_error_reports_instead_of_raising",
+      "status": "PASS"
+    }
+  ]
+}

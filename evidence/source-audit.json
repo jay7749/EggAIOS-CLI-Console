@@ -1,0 +1,270 @@
+[
+  {
+    "repo": "Augani/agent-orchestrator",
+    "sha": "8d9b897c49500e8e1b54ec8028352544db95618d",
+    "updated": "2026-09-14T19:30:36Z",
+    "entry": "plugins/agent-orchestrator/scripts/cli_agent_job.py",
+    "entry_sha256": "033464528550263bd5155ef4160535ec98971a5a00b20676c5a23152d4f3f544",
+    "license": "MIT License",
+    "license_sha256": "c113c613a08c12a46231d8b881a44cc0e7eb1fb34a7f54a31eb7bfcb7934f2f1",
+    "adapter_path_hints": {
+      "codex": [
+        "plugins/agent-orchestrator/.codex-plugin/plugin.json"
+      ],
+      "claude": [],
+      "gemini": [],
+      "agy": [],
+      "grok": []
+    },
+    "static_check": "PASS",
+    "runtime": "SKIPPED",
+    "note": "Python job runner imports POSIX fcntl at module scope; native Windows cannot import the entry point.",
+    "published_advisories_first_page": []
+  },
+  {
+    "repo": "CodeAlive-AI/pragmatic-orchestration",
+    "sha": "8893b2dc036d0b09df433c267e87ad445ac9d99e",
+    "updated": "2026-11-22T14:51:21+08:00",
+    "entry": "skills/pragmatic-orchestration/scripts/lib/steer/adapters/grok.py",
+    "entry_sha256": "8f120ad37eb9bad2b35325e1bb94f3f39b6bef2ff185ab8ebc5af6166f4aea50",
+    "license": "MIT License",
+    "license_sha256": "640b1276eb3823446a8ad2edf0e0760c997ce7ed7d3a4a111fefd02d0ed48156",
+    "adapter_path_hints": {
+      "codex": [
+        "skills/pragmatic-orchestration/scripts/lib/steer/adapters/codex.py"
+      ],
+      "claude": [
+        ".claude-plugin/marketplace.json",
+        ".claude-plugin/plugin.json",
+        "skills/pragmatic-orchestration/scripts/lib/steer/adapters/claude.py"
+      ],
+      "gemini": [],
+      "agy": [
+        "skills/pragmatic-orchestration/scripts/lib/steer/adapters/agy.py"
+      ],
+      "grok": [
+        "skills/pragmatic-orchestration/scripts/lib/steer/adapters/grok.py",
+        "skills/remote-agents/scripts/auth-grok.sh"
+      ]
+    },
+    "static_check": "PASS",
+    "runtime": "SKIPPED",
+    "note": "Python ACP steering and completion acknowledgements; shell launchers and optional Electron UI need separate testing.",
+    "published_advisories_first_page": []
+  },
+  {
+    "repo": "mco-org/mco",
+    "sha": "7ce642193a127f3fac9c68fb10c5d0198d4e837e",
+    "updated": "2026-11-07T01:40:39+08:00",
+    "entry": "runtime/adapters/agy.py",
+    "entry_sha256": "77e01ae5335d82c4c3608a391a30a3834cc7123d05eef470ad5f2b9521ad32b3",
+    "license": "MIT License",
+    "license_sha256": "3fa26351661f18d8bb99c990d28a7a0ee84fe8d8c745d173478307ef4b4a47af",
+    "adapter_path_hints": {
+      "codex": [
+        "docs/probes/2026-02-26/.probe_codex_home/shell_snapshots/019c97c8-a15b-7453-bebd-bb882448604b.sh",
+        "docs/probes/2026-02-26/.probe_codex_home/shell_snapshots/019c97c9-bc32-7643-bddc-e43dd4ae712f.sh",
+        "docs/probes/2026-02-26/.probe_codex_home/skills/.system/skill-creator/scripts/generate_openai_yaml.py"
+      ],
+      "claude": [
+        "docs/probes/2026-02-26/claude/C0/parsed.json",
+        "docs/probes/2026-02-26/claude/C0/result.json",
+        "docs/probes/2026-02-26/claude/C1/parsed.json"
+      ],
+      "gemini": [
+        "docs/probes/2026-02-26/gemini/C0/parsed.json",
+        "docs/probes/2026-02-26/gemini/C0/result.json",
+        "docs/probes/2026-02-26/gemini/C1/parsed.json"
+      ],
+      "agy": [
+        "runtime/adapters/agy.py",
+        "tests/test_agy_adapter.py"
+      ],
+      "grok": [
+        "runtime/adapters/grok.py",
+        "tests/test_grok_cursor_adapters.py"
+      ]
+    },
+    "static_check": "PASS",
+    "runtime": "SKIPPED",
+    "note": "Python adapter suite includes agy, Codex, Claude, Gemini, Grok, Ollama. Individual transports have independent permissions.",
+    "published_advisories_first_page": []
+  },
+  {
+    "repo": "zetbrush/multiagents",
+    "sha": "6038986b739937aaf3f2da2346e97a25f00369b1",
+    "updated": "2026-10-20T11:55:07-07:00",
+    "entry": "server.ts",
+    "entry_sha256": "f30a7704c0de2c18f139a803a3456401d7fccd54658fffdf531f3e9ec9e74c04",
+    "license": "per-package/unclear",
+    "license_sha256": null,
+    "adapter_path_hints": {
+      "codex": [
+        "adapters/codex-adapter.ts",
+        "orchestrator/codex-driver.ts",
+        "tests/codex-driver.test.ts"
+      ],
+      "claude": [
+        "adapters/claude-adapter.ts",
+        "orchestrator/claude-driver.ts",
+        "tests/claude-driver.test.ts"
+      ],
+      "gemini": [
+        "adapters/gemini-adapter.ts"
+      ],
+      "agy": [],
+      "grok": []
+    },
+    "static_check": "PASS",
+    "runtime": "SKIPPED",
+    "note": "Bun MCP dispatcher for Claude, Codex and Gemini. npm lifecycle scripts modify integration state. Root license file absent.",
+    "published_advisories_first_page": []
+  },
+  {
+    "repo": "ugorur/orka",
+    "sha": "2fb96c81f04e0806d52012ab22111f429cf14bb6",
+    "updated": "2026-11-23T18:12:06+03:00",
+    "entry": "skills/orka/scripts/workers/grok.sh",
+    "entry_sha256": "3b89ddd45aff181a5b507c28996748521607101b89c962315a2a72323899c7dc",
+    "license": "MIT License",
+    "license_sha256": "8820e6bcc171e6af1fcf077a71045bf916188c179968e848d9dec1c2960e0391",
+    "adapter_path_hints": {
+      "codex": [
+        ".codex-plugin/plugin.json",
+        "skills/orka/scripts/workers/codex.sh"
+      ],
+      "claude": [
+        ".claude-plugin/marketplace.json",
+        ".claude-plugin/plugin.json",
+        "skills/orka/scripts/workers/claude.sh"
+      ],
+      "gemini": [
+        "skills/orka/scripts/workers/gemini.sh"
+      ],
+      "agy": [],
+      "grok": [
+        "skills/orka/scripts/workers/grok.sh"
+      ]
+    },
+    "static_check": "PASS",
+    "runtime": "SKIPPED",
+    "note": "Bash workers with jq and Unix redirection. Grok auto-approval unsuitable for this application.",
+    "published_advisories_first_page": []
+  },
+  {
+    "repo": "OrchestratorInc/agent-orchestrator",
+    "sha": "bd073c7743d5d05c9278dcfcac610febafcaa16d",
+    "updated": "2026-11-24T17:03:56+05:30",
+    "entry": "backend/cmd/ao-mcp/main.go",
+    "entry_sha256": "d05ce0afee5be49d23e113dbd7ac1758d53baaf8c23c41177bceffaa14e8a2a2",
+    "license": "Apache License",
+    "license_sha256": "1a2219722b7ef58364065e9073a2cb2831891eb147a785742a31431c9cddad1d",
+    "adapter_path_hints": {
+      "codex": [
+        "backend/cmd/gencodexproto/main.go",
+        "backend/internal/adapters/agent/codex/activity.go",
+        "backend/internal/adapters/agent/codex/activity_test.go"
+      ],
+      "claude": [
+        ".claude/skills/bug-triage/scripts/push_fix_to_github.py",
+        "backend/internal/adapters/agent/claudecode/activity.go",
+        "backend/internal/adapters/agent/claudecode/activity_test.go"
+      ],
+      "gemini": [
+        "backend/internal/adapters/agent/gemini/auth_test.go",
+        "backend/internal/adapters/agent/gemini/conformance_test.go",
+        "backend/internal/adapters/agent/gemini/continuation.go"
+      ],
+      "agy": [
+        "backend/internal/adapters/agent/agy/activity.go",
+        "backend/internal/adapters/agent/agy/activity_test.go",
+        "backend/internal/adapters/agent/agy/agy.go"
+      ],
+      "grok": [
+        "backend/internal/adapters/agent/grok/auth.go",
+        "backend/internal/adapters/agent/grok/auth_evidence_test.go",
+        "backend/internal/adapters/agent/grok/auth_test.go"
+      ]
+    },
+    "static_check": "PASS",
+    "runtime": "SKIPPED",
+    "note": "Go stdio MCP connected to a daemon; separate desktop frontend, native Windows release is a larger integration.",
+    "published_advisories_first_page": []
+  },
+  {
+    "repo": "vercel-labs/skills",
+    "sha": "57217cf86ba38148a57af9e90d14a4c049558330",
+    "updated": "2026-11-17T09:58:01+09:00",
+    "entry": "src/cli.ts",
+    "entry_sha256": "3418379f1ef87378ef51d69a62cd2dc51ab5b1aa7e89d95268cc4d8d810f0292",
+    "license": "MIT License",
+    "license_sha256": "661142e53c313d2bb5e1b055f5c0a39001450ff1b5e27b89dc4bc7de9a6352ca",
+    "adapter_path_hints": {
+      "codex": [],
+      "claude": [],
+      "gemini": [],
+      "agy": [],
+      "grok": [
+        "tests/grok-agent.test.ts"
+      ]
+    },
+    "static_check": "PASS",
+    "runtime": "SKIPPED",
+    "note": "Node/TypeScript; add and use have separate parsers, check performs update in check mode. Review layer needed before activation.",
+    "published_advisories_first_page": []
+  },
+  {
+    "repo": "obra/superpowers",
+    "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "updated": "2026-11-03T14:17:07-08:00",
+    "entry": "skills/systematic-debugging/SKILL.md",
+    "entry_sha256": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202",
+    "license": "MIT License",
+    "license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "adapter_path_hints": {
+      "codex": [
+        ".codex-plugin/plugin.json",
+        "scripts/package-codex-plugin.sh",
+        "scripts/sync-to-codex-plugin.sh"
+      ],
+      "claude": [
+        ".claude-plugin/marketplace.json",
+        ".claude-plugin/plugin.json",
+        "tests/claude-code/analyze-token-usage.py"
+      ],
+      "gemini": [
+        "gemini-extension.json"
+      ],
+      "agy": [],
+      "grok": []
+    },
+    "static_check": "PASS",
+    "runtime": "SKIPPED",
+    "note": "Markdown debugging workflow; optional hooks/plugins have their own execution surface.",
+    "published_advisories_first_page": []
+  },
+  {
+    "repo": "openai/plugins",
+    "sha": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+    "updated": "2026-11-18T11:14:24-08:00",
+    "entry": ".agents/plugins/marketplace.json",
+    "entry_sha256": "37b0d5c95fef38561c578b73506f7e987e924617d5f002cbfa50f2d34554b380",
+    "license": "per-package/unclear",
+    "license_sha256": null,
+    "adapter_path_hints": {
+      "codex": [
+        "plugins/adobe/.codex-plugin/plugin.json",
+        "plugins/airtable/.codex-plugin/plugin.json",
+        "plugins/atlassian-rovo/.codex-plugin/plugin.json"
+      ],
+      "claude": [],
+      "gemini": [],
+      "agy": [],
+      "grok": []
+    },
+    "static_check": "PASS",
+    "runtime": "SKIPPED",
+    "note": "JSON marketplace plus separate plugin manifests, MCP bundles and per-plugin terms. No blanket root license.",
+    "published_advisories_first_page": []
+  }
+]

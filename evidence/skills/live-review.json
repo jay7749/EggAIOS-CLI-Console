@@ -1,0 +1,21 @@
+{
+  "review": {
+    "repo": "obra/superpowers",
+    "path": "skills/verification-before-completion",
+    "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion",
+    "updated": "2026-11-03T22:17:07Z",
+    "name": "verification-before-completion",
+    "sha256": "f70e8a1b41cafd9d1989576eae9191a31831c71e4915365ee1927e2ca6cfe0e8",
+    "files": {
+      "SKILL.md": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+    },
+    "license": "MIT",
+    "license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "reviewed_at": "2026-11-24T11:47:06+00:00",
+    "status": "APPROVED",
+    "findings": [],
+    "review_folder": "review-5kgarjm6"
+  },
+  "installed": true
+}
